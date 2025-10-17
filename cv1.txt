@@ -1,0 +1,35 @@
+Name: Sofia Andersson Email: sofia.andersson.design@gmail.com Phone: +46 70 123 4567 Portfolio: www.sofiaandersson.design LinkedIn: linkedin.com/in/sofiaanderssonux
+
+Education
+B.A. in Interaction Design Umeå University, Sweden — 2022
+
+Experience
+UX Design Intern Northvolt Digital, Stockholm — Jan 2023–Aug 2023
+
+Conducted user interviews and usability tests for internal dashboard tools
+
+Created wireframes and prototypes in Figma
+
+Collaborated with developers to refine user flows
+
+Freelance UX Designer Remote — Sep 2023–Present
+
+Designed mobile interfaces for 3 startup clients
+
+Delivered user personas, journey maps, and A/B testing reports
+
+Improved client conversion rates by up to 18%
+
+Skills
+Figma, Adobe XD, Miro
+
+HTML/CSS basics
+
+User research, wireframing, prototyping
+
+Agile collaboration
+
+Projects
+“EcoTrack” app: Designed onboarding flow and dashboard for sustainability tracking
+
+“BookNest” website: Led UX redesign for indie bookstore, increasing time-on-site by 40%
